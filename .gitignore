@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+analysis_output.txt
+stats_output.txt
+player_stats_output.txt
+prediction_result.txt
+prediction_result_enhanced.txt
